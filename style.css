@@ -233,3 +233,15 @@ img { max-width: 100%; display: block; }
   .footer-brand { align-items: flex-start; flex-direction: column; }
   .hero-card { position: relative; left: auto; bottom: auto; width: calc(100% - 24px); margin: 16px 12px 0; }
 }
+
+/* Keep the ecosystem artwork and MJ Identity caption separate at every width. */
+.hero-visual { width: 100%; max-width: 500px; min-width: 0; justify-self: center; }
+.hero-visual img { display: block; width: 100%; height: auto; min-height: 0; object-fit: contain; }
+.hero-card { position: static; width: 100%; margin: 12px 0 0; padding: clamp(14px, 2vw, 20px); }
+.hero-card span { margin-bottom: 4px; }
+.hero-card strong { display: block; font-size: clamp(.97rem, 1.45vw, 1.1rem); }
+.leader-contact a, .contact-row a { overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .hero-visual img { border-radius: 14px; }
+  .hero-card { box-shadow: none; }
+}
