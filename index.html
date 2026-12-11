@@ -4,12 +4,32 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#062d59" />
-  <meta name="description" content="MJ World (Pty) Ltd is a logistics support institution connecting people, businesses, service providers and opportunities across the logistics industry and Southern Africa." />
-  <meta property="og:title" content="MJ World (Pty) Ltd | The Logistics Institution" />
+  <meta name="description" content="MJ World (Pty) Ltd is an independent logistics connector for drivers, businesses, fleet operators and industry service providers. We Connect. We Don't Compete." />
+  <meta property="og:title" content="MJ World (Pty) Ltd | The Logistics Connector" />
   <meta property="og:description" content="The Logistics Connector. One Call. Endless Solutions." />
   <meta property="og:type" content="website" />
-  <title>MJ World (Pty) Ltd | The Logistics Institution</title>
+  <title>MJ World (Pty) Ltd | The Logistics Connector</title>
   <link rel="stylesheet" href="style.css?v=mj-identity" />
+  <style>
+    .hero h1 { font-size: clamp(2.15rem, 6vw, 5.6rem); line-height: .97; }
+    .hero-grid > * { min-width: 0; }
+    .hero-visual .pillar-map { padding: clamp(12px, 3vw, 24px); border: 1px solid #cfe3f3; border-radius: 20px; background: linear-gradient(145deg,#fff,#eaf6ff); box-shadow: var(--shadow); }
+    .hero-visual .pillar-map img { width: min(172px,70%); margin: 0 auto 14px; box-shadow: none; border-radius: 0; }
+    .pillar-map ol { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+    .pillar-map li { display: flex; }
+    .pillar-map a { display: flex; width: 100%; align-items: center; gap: 7px; padding: 9px; border: 1px solid #dbe9f2; border-radius: 9px; background: #fff; color: var(--navy); font-size: .84rem; line-height: 1.25; font-weight: 800; }
+    .pillar-map a span { flex: none; color: var(--blue); font-size: .72rem; }
+    .pillar-map a:hover { border-color: var(--blue); }
+    .service-card { display: flex; flex-direction: column; align-items: flex-start; }
+    .service-card a { margin-top: auto; padding-top: 16px; color: var(--navy); font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+    .service-card, #contact { scroll-margin-top: 116px; }
+    .contact-intro .enquiries { padding-left: 19px; color: #dbeeff; }
+    .contact-intro .enquiries li { margin-block: 7px; }
+    .contact-intro .enquiries a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+    .contact-row > div > a + a { display: block; }
+    @media(max-width:560px) { .hero h1 { font-size: clamp(2.1rem, 10vw, 3.5rem); } }
+    @media(max-width:350px) { .pillar-map ol { grid-template-columns: 1fr; } }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -26,7 +46,7 @@
         <a href="#who-we-are">Who We Are</a>
         <a href="#what-we-do">What We Do</a>
         <a href="#leadership">Leadership</a>
-        <a href="#contact">How to Find Us</a>
+        <a href="#contact">Enquire &amp; Contact</a>
       </nav>
       <a class="nav-cta" href="tel:+27875105004">Call 087 510 5004</a>
     </div>
@@ -37,11 +57,11 @@
       <div class="hero-grid container">
         <div class="hero-copy">
           <div class="eyebrow">MJ WORLD (PTY) LTD</div>
-          <h1>THE LOGISTICS<br><span>INSTITUTION</span></h1>
-          <p class="hero-subtitle">The Logistics Connector</p>
-          <p class="hero-lead">We connect people, businesses, service providers and opportunities across the logistics industry and Southern Africa.</p>
+          <h1>THE LOGISTICS<br><span>CONNECTOR</span></h1>
+          <p class="hero-subtitle">We Connect. We Don't Compete.</p>
+          <p class="hero-lead">Connecting drivers, businesses, fleet operators and industry service providers through six areas of logistics support.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#what-we-do">Explore Our Support</a>
+            <a class="btn btn-primary" href="#contact">Make an Enquiry</a>
             <a class="btn btn-outline" href="https://wa.me/27735916751" target="_blank" rel="noopener">WhatsApp Us</a>
           </div>
           <div class="hero-proof" aria-label="Key facts">
@@ -52,7 +72,17 @@
         </div>
 
         <div class="hero-visual" aria-label="MJ World ecosystem">
-          <img src="hero-mj-ecosystem-clean.png" width="1672" height="941" alt="MJ World ecosystem showing the six support pillars around the MJ World brand" />
+          <div class="pillar-map">
+            <img src="mj-world-wordmark.png" alt="MJ World" />
+            <ol aria-label="Six areas of logistics support">
+              <li><a href="#pillar-1"><span aria-hidden="true">01</span>Drivers &amp; Workforce</a></li>
+              <li><a href="#pillar-2"><span aria-hidden="true">02</span>Breakdown &amp; Workshop Support</a></li>
+              <li><a href="#pillar-3"><span aria-hidden="true">03</span>Compliance &amp; Licensing</a></li>
+              <li><a href="#pillar-4"><span aria-hidden="true">04</span>Accommodation &amp; Corridor Care</a></li>
+              <li><a href="#pillar-5"><span aria-hidden="true">05</span>Enterprise &amp; Fleet Support</a></li>
+              <li><a href="#pillar-6"><span aria-hidden="true">06</span>Industry Connections</a></li>
+            </ol>
+          </div>
           <div class="hero-card">
             <span>MJ Identity</span>
             <strong>MJ World connects the logistics ecosystem through six key support pillars.</strong>
@@ -66,11 +96,11 @@
       <div class="container identity-grid">
         <div>
           <span class="mini-label">WE ARE</span>
-          <strong>A logistics support institution and industry connector.</strong>
+          <strong>An independent logistics connector.</strong>
         </div>
         <div>
           <span class="mini-label">WE ARE NOT</span>
-          <strong>A freight carrier, fleet owner or recruitment agency.</strong>
+          <strong>A freight carrier, fleet owner or driver recruitment company.</strong>
         </div>
       </div>
     </section>
@@ -82,11 +112,11 @@
           <h2>A central connection point for the logistics industry.</h2>
         </div>
         <div class="section-copy">
-          <p>MJ World is a logistics support institution connecting people, businesses, service providers and opportunities across the logistics industry and Southern Africa.</p>
-          <p>We do not own a fleet and we are not a freight carrier. Our purpose is to connect the right people, services and support around the industry so businesses and professionals can move forward with greater confidence.</p>
+          <p>MJ World is an independent logistics connector. We bring drivers, businesses, fleet operators and service providers together around real opportunities and practical requirements.</p>
+          <p>When you tell us what you need, we help you find the right connections within our logistics network.</p>
           <div class="callout">
-            <strong>Our position:</strong>
-            <span>MJ World is not hiring — we connect talent to the industry.</span>
+            <strong>We Connect. We Don't Compete.</strong>
+            <span>We do not employ, recruit or supply drivers. We connect drivers to opportunities and do not compete with the businesses and service providers in our network.</span>
           </div>
         </div>
       </div>
@@ -101,35 +131,41 @@
         </div>
 
         <div class="service-grid">
-          <article class="service-card">
-            <div class="icon">01</div>
-            <h3>Workforce &amp; Driver Supply</h3>
-            <p>Connecting logistics businesses with suitable drivers and workforce support through industry networks.</p>
+          <article class="service-card" id="pillar-1">
+            <div class="icon" aria-hidden="true">01</div>
+            <h3>Drivers &amp; Workforce</h3>
+            <p>Connecting drivers to opportunities.</p>
+            <a href="https://wa.me/27735916751?text=Hello%20MJ%20World%20team%2C%20I'd%20like%20to%20enquire%20about%20Drivers%20%26%20Workforce.%0A%0AMy%20requirements%3A%20" target="_blank" rel="noopener">Request a driver connection</a>
           </article>
-          <article class="service-card">
-            <div class="icon">02</div>
-            <h3>Compliance Support</h3>
-            <p>Helping clients connect with relevant support for operational, driver and logistics compliance requirements.</p>
+          <article class="service-card" id="pillar-2">
+            <div class="icon" aria-hidden="true">02</div>
+            <h3>Breakdown &amp; Workshop Support</h3>
+            <p>Connecting drivers to technical assistance.</p>
+            <a href="https://wa.me/27735916751?text=Hello%20MJ%20World%20team%2C%20I'd%20like%20to%20enquire%20about%20Breakdown%20%26%20Workshop%20Support.%0A%0AMy%20requirements%3A%20" target="_blank" rel="noopener">Request technical assistance</a>
           </article>
-          <article class="service-card">
-            <div class="icon">03</div>
-            <h3>Fleet Support</h3>
-            <p>Connecting fleet owners and operators with practical services and support needed to keep operations moving.</p>
+          <article class="service-card" id="pillar-3">
+            <div class="icon" aria-hidden="true">03</div>
+            <h3>Compliance &amp; Licensing</h3>
+            <p>Supporting documentation and compliance needs.</p>
+            <a href="https://wa.me/27735916751?text=Hello%20MJ%20World%20team%2C%20I'd%20like%20to%20enquire%20about%20Compliance%20%26%20Licensing.%0A%0AMy%20requirements%3A%20" target="_blank" rel="noopener">Enquire about compliance and licensing</a>
           </article>
-          <article class="service-card">
-            <div class="icon">04</div>
-            <h3>Accommodation Coordination</h3>
-            <p>Coordinating accommodation connections for drivers, workers and logistics-related operational needs.</p>
+          <article class="service-card" id="pillar-4">
+            <div class="icon" aria-hidden="true">04</div>
+            <h3>Accommodation &amp; Corridor Care</h3>
+            <p>Connecting drivers to accommodation.</p>
+            <a href="https://wa.me/27735916751?text=Hello%20MJ%20World%20team%2C%20I'd%20like%20to%20enquire%20about%20Accommodation%20%26%20Corridor%20Care.%0A%0AMy%20requirements%3A%20" target="_blank" rel="noopener">Request accommodation or corridor assistance</a>
           </article>
-          <article class="service-card">
-            <div class="icon">05</div>
-            <h3>Enterprise Support</h3>
-            <p>Connecting logistics-linked businesses to useful services, opportunities and support for growth and operations.</p>
+          <article class="service-card" id="pillar-5">
+            <div class="icon" aria-hidden="true">05</div>
+            <h3>Enterprise &amp; Fleet Support</h3>
+            <p>Supporting transport businesses.</p>
+            <a href="https://wa.me/27735916751?text=Hello%20MJ%20World%20team%2C%20I'd%20like%20to%20enquire%20about%20Enterprise%20%26%20Fleet%20Support.%0A%0AMy%20requirements%3A%20" target="_blank" rel="noopener">Enquire about fleet or enterprise support</a>
           </article>
-          <article class="service-card">
-            <div class="icon">06</div>
+          <article class="service-card" id="pillar-6">
+            <div class="icon" aria-hidden="true">06</div>
             <h3>Industry Connections</h3>
-            <p>Creating connections between drivers, fleet owners, companies and logistics service providers across the industry.</p>
+            <p>Connecting businesses and service providers.</p>
+            <a href="https://wa.me/27735916751?text=Hello%20MJ%20World%20team%2C%20I'd%20like%20to%20enquire%20about%20Industry%20Connections.%0A%0AMy%20requirements%3A%20" target="_blank" rel="noopener">Request an industry connection</a>
           </article>
         </div>
       </div>
@@ -139,10 +175,10 @@
       <div class="container position-box">
         <div>
           <div class="eyebrow light">OUR POSITION</div>
-          <h2>Connection before confusion.</h2>
+          <h2>We connect the industry.</h2>
         </div>
         <div class="position-copy">
-          <p>MJ World is building a central connection point where drivers, fleet owners, companies and logistics service providers can find the support and industry connections they need.</p>
+          <p>We help people and businesses find the right support without taking the place of the service providers who deliver it.</p>
           <p class="position-line">You bring the need. <strong>We help connect the solution.</strong></p>
         </div>
       </div>
@@ -162,7 +198,10 @@
               <span>CEO</span>
               <h3>Sifiso Mndzebele</h3>
               <p>Driving the institution's direction, partnerships and industry connections.</p>
-              <div class="leader-contact"><a href="mailto:sifiso@mjworld.co.za">sifiso@mjworld.co.za</a></div>
+              <div class="leader-contact">
+                <a href="tel:+27735916751">+27 73 591 6751</a>
+                <a href="mailto:sifiso@mjworld.co.za">sifiso@mjworld.co.za</a>
+              </div>
             </div>
           </article>
           <article class="leader-card">
@@ -184,9 +223,16 @@
     <section class="section contact" id="contact">
       <div class="container contact-grid">
         <div class="contact-intro">
-          <div class="eyebrow light">HOW TO FIND US</div>
+          <div class="eyebrow light">ENQUIRE &amp; CONTACT</div>
           <h2>Need a logistics connection? Start with MJ World.</h2>
-          <p>Tell us what support you need and we will help connect you to the right direction within our logistics network.</p>
+          <p>Tell us what you need, where you need it, and how best to reach you. Choose a topic to open a draft in WhatsApp or email, then send it directly to our team.</p>
+          <ul class="enquiries">
+            <li><a href="mailto:info@mjworld.co.za?subject=Business%20or%20service%20requirement&amp;body=Hello%20MJ%20World%20team%2C%0A%0AName%20or%20business%3A%0AContact%20details%3A%0ARequirements%3A%0A">Submit a business or service requirement</a></li>
+            <li><a href="https://wa.me/27735916751?text=Hello%20MJ%20World%20team%2C%20I'd%20like%20to%20enquire%20about%20driver%20connections.%0A%0AMy%20requirements%3A%20" target="_blank" rel="noopener">Request a driver connection</a></li>
+            <li><a href="https://wa.me/27735916751?text=Hello%20MJ%20World%20team%2C%20I'd%20like%20to%20enquire%20about%20fleet%20or%20enterprise%20support.%0A%0AMy%20requirements%3A%20" target="_blank" rel="noopener">Enquire about fleet or enterprise support</a></li>
+            <li><a href="https://wa.me/27735916751?text=Hello%20MJ%20World%20team%2C%20I'd%20like%20to%20enquire%20about%20accommodation%20or%20corridor%20assistance.%0A%0AMy%20requirements%3A%20" target="_blank" rel="noopener">Request accommodation or corridor assistance</a></li>
+            <li><a href="mailto:info@mjworld.co.za?subject=Partnership%20or%20service-provider%20proposal&amp;body=Hello%20MJ%20World%20team%2C%0A%0AName%20or%20business%3A%0AContact%20details%3A%0ARequirements%3A%0A">Submit a partnership or service-provider proposal</a></li>
+          </ul>
           <div class="contact-actions">
             <a class="btn btn-white" href="tel:+27875105004">Call 087 510 5004</a>
             <a class="btn btn-whatsapp" href="https://wa.me/27735916751" target="_blank" rel="noopener">WhatsApp 073 591 6751</a>
@@ -212,12 +258,15 @@
           </div>
           <div class="contact-row">
             <span class="contact-label">CEO</span>
-            <a href="mailto:sifiso@mjworld.co.za">sifiso@mjworld.co.za</a>
+            <div>
+              <a href="tel:+27735916751">+27 73 591 6751</a>
+              <a href="mailto:sifiso@mjworld.co.za">sifiso@mjworld.co.za</a>
+            </div>
           </div>
           <div class="contact-row">
             <span class="contact-label">Managing Director</span>
             <div>
-              <a href="tel:+27606659417">+27 60 665 9417</a><br />
+              <a href="tel:+27606659417">+27 60 665 9417</a>
               <a href="mailto:thandi@mjworld.co.za">thandi@mjworld.co.za</a>
             </div>
           </div>
@@ -238,13 +287,13 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <img src="mj-world-wordmark.png" alt="MJ World logo" />
-        <p>MJ World (Pty) Ltd<br />The Logistics Institution</p>
+        <p>MJ World (Pty) Ltd<br />The Logistics Connector</p>
       </div>
       <div class="footer-links">
         <a href="#who-we-are">Who We Are</a>
         <a href="#what-we-do">What We Do</a>
         <a href="#leadership">Leadership</a>
-        <a href="#contact">How to Find Us</a>
+        <a href="#contact">Enquire &amp; Contact</a>
       </div>
       <div class="footer-copy">
         <p>One Call. Endless Solutions.</p>
@@ -255,6 +304,23 @@
 
   <a class="floating-whatsapp" href="https://wa.me/27735916751" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WA</a>
 
-  <script src="script.js"></script>
+  <script>
+    const menu = document.querySelector('.menu-toggle');
+    const nav = document.getElementById('main-nav');
+    function setMenu(open) {
+      nav.classList.toggle('open', open);
+      menu.setAttribute('aria-expanded', String(open));
+      menu.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+    }
+    menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') !== 'true'));
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+        setMenu(false);
+        menu.focus();
+      }
+    });
+  </script>
 </body>
 </html>
+
