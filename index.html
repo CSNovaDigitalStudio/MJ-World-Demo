@@ -13,13 +13,8 @@
   <style>
     .hero h1 { font-size: clamp(2.15rem, 6vw, 5.6rem); line-height: .97; }
     .hero-grid > * { min-width: 0; }
-    .hero-visual .pillar-map { padding: clamp(12px, 3vw, 24px); border: 1px solid #cfe3f3; border-radius: 20px; background: linear-gradient(145deg,#fff,#eaf6ff); box-shadow: var(--shadow); }
-    .hero-visual .pillar-map img { width: min(172px,70%); margin: 0 auto 14px; box-shadow: none; border-radius: 0; }
-    .pillar-map ol { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
-    .pillar-map li { display: flex; }
-    .pillar-map a { display: flex; width: 100%; align-items: center; gap: 7px; padding: 9px; border: 1px solid #dbe9f2; border-radius: 9px; background: #fff; color: var(--navy); font-size: .84rem; line-height: 1.25; font-weight: 800; }
-    .pillar-map a span { flex: none; color: var(--blue); font-size: .72rem; }
-    .pillar-map a:hover { border-color: var(--blue); }
+    .hero-card a { text-decoration: underline; text-underline-offset: 3px; }
+    #what-we-do { scroll-margin-top: 116px; }
     .service-card { display: flex; flex-direction: column; align-items: flex-start; }
     .service-card a { margin-top: auto; padding-top: 16px; color: var(--navy); font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
     .service-card, #contact { scroll-margin-top: 116px; }
@@ -28,7 +23,6 @@
     .contact-intro .enquiries a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
     .contact-row > div > a + a { display: block; }
     @media(max-width:560px) { .hero h1 { font-size: clamp(2.1rem, 10vw, 3.5rem); } }
-    @media(max-width:350px) { .pillar-map ol { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
@@ -72,20 +66,10 @@
         </div>
 
         <div class="hero-visual" aria-label="MJ World ecosystem">
-          <div class="pillar-map">
-            <img src="mj-world-wordmark.png" alt="MJ World" />
-            <ol aria-label="Six areas of logistics support">
-              <li><a href="#pillar-1"><span aria-hidden="true">01</span>Drivers &amp; Workforce</a></li>
-              <li><a href="#pillar-2"><span aria-hidden="true">02</span>Breakdown &amp; Workshop Support</a></li>
-              <li><a href="#pillar-3"><span aria-hidden="true">03</span>Compliance &amp; Licensing</a></li>
-              <li><a href="#pillar-4"><span aria-hidden="true">04</span>Accommodation &amp; Corridor Care</a></li>
-              <li><a href="#pillar-5"><span aria-hidden="true">05</span>Enterprise &amp; Fleet Support</a></li>
-              <li><a href="#pillar-6"><span aria-hidden="true">06</span>Industry Connections</a></li>
-            </ol>
-          </div>
+          <img src="mj-world-logistics-network.webp" width="1672" height="941" fetchpriority="high" alt="The MJ World logo at the centre of a network linking its six areas of logistics support." />
           <div class="hero-card">
             <span>MJ Identity</span>
-            <strong>MJ World connects the logistics ecosystem through six key support pillars.</strong>
+            <strong>MJ World connects the logistics ecosystem through <a href="#what-we-do">six key support pillars</a>.</strong>
           </div>
         </div>
       </div>
@@ -323,4 +307,3 @@
   </script>
 </body>
 </html>
-
